@@ -38,100 +38,146 @@
 </script>
 
 </body>
-<!DOCTYPE html>
-<html lang="es">
-<head>
-  <meta charset="UTF-8">
   <title>Nuestra Empresa</title>
+  <!-- Fuente moderna de Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
   <style>
+    /* ====== Estilo general ====== */
     body {
-      font-family: Arial, sans-serif;
-      margin: 40px;
-      background-color: #f9f9f9;
-      color: #333;
-    }
-    h1 {
-      color: #2c3e50;
-    }
-    p {
+      background-color: white;
+      color: #000;
+      font-family: 'Open Sans', sans-serif;
       line-height: 1.6;
+      margin: 0;
+      padding: 0;
     }
-  </style>
-</head>
-<body>
-  <h1>Nuestra Empresa</h1>
-  <p>
-    Nos enorgullece ser una empresa líder en el sector, siempre comprometida con la calidad, la seguridad y el cuidado del medio ambiente. Nuestro equipo de trabajo altamente capacitado y comprometido con los valores de nuestra empresa es clave para lograr la satisfacción de nuestros clientes y cumplir con nuestra responsabilidad social y ambiental.
-  </p>
 
-  <p>
-    Siempre estamos en constante búsqueda de innovaciones y mejoras en nuestros procesos, con el fin de ofrecer un servicio cada vez más eficiente y sostenible. Creemos en la transparencia, la ética y la responsabilidad en nuestra gestión empresarial, y trabajamos día a día para mantener la confianza de nuestros clientes y la sociedad en general.
-  </p>
-<!DOCTYPE html>
-<html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <title>¿Quiénes somos?</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      background-color: #f8f8f8;
-      color: #333;
-      margin: 40px;
+    main {
+      max-width: 1100px;
+      margin: auto;
+      padding: 20px;
     }
+
+    /* ====== Títulos ====== */
     h1, h2 {
-      color: #2c3e50;
+      text-align: center;
+      color: #145A32; /* Verde oscuro */
+      text-decoration: underline;
+      margin-bottom: 20px;
+      font-weight: 600;
     }
-    p {
-      line-height: 1.6;
+
+    /* ====== Secciones ====== */
+    .seccion {
+      margin-bottom: 40px;
+      padding: 20px;
+      background: #fff;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    }
+
+    /* ====== Texto ====== */
+    p, li {
+      text-align: justify;
+      font-size: 1rem;
+    }
+
+    /* ====== Listas personalizadas ====== */
+    ul {
+      list-style: none;
+      padding-left: 20px;
+    }
+    ul li::before {
+      content: "✔";
+      color: #145A32;
+      font-weight: bold;
+      margin-right: 8px;
+    }
+
+    ol {
+      padding-left: 20px;
+    }
+    ol li {
+      margin-bottom: 10px;
+    }
+
+    /* ====== Bloque de contacto ====== */
+    .contacto {
+      background-color: #f9f9f9;
+      border-left: 5px solid #145A32;
+      padding: 20px;
+      border-radius: 5px;
+    }
+    .contacto p {
+      margin: 5px 0;
+    }
+    .contacto a {
+      color: #145A32;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .contacto a:hover {
+      text-decoration: underline;
+    }
+
+    /* ====== Responsivo ====== */
+    @media (max-width: 768px) {
+      main {
+        padding: 10px;
+      }
+      h1, h2 {
+        font-size: 1.4rem;
+      }
+      p, li {
+        font-size: 0.95rem;
+      }
     }
   </style>
 </head>
 <body>
 
-  <h1>¿Quiénes somos?</h1>
-  <h2>Sobre Nosotros</h2>
-  <p>
-    Somos una empresa prestadora de servicios públicos, que se encarga de la administración, operación y mantenimiento integral del relleno sanitario Doña Juana, incluida la ejecución del plan de obras e inversiones, en las actividades de disposición final de residuos, tratamiento de lixiviados y tratamiento de residuos provenientes del servicio público de aseo de la ciudad de Bogotá, D.C.
-  </p>
-<!DOCTYPE html>
-<html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <title>Misión y Visión</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      margin: 40px;
-      background-color: #f4f4f4;
-      color: #2c3e50;
-    }
-    h1 {
-      color: #2c3e50;
-    }
-    h2 {
-      color: #2c3e50;
-      margin-top: 40px;
-    }
-    p {
-      line-height: 1.6;
-      margin-top: 10px;
-    }
-  </style>
-</head>
-<body>
+  <main>
+    <h1>Nuestra Empresa</h1>
+    <div class="seccion">
+      <p>Nos enorgullece ser una empresa líder en el sector, siempre comprometida con la calidad, la seguridad y el cuidado del medio ambiente. Nuestro equipo de trabajo altamente capacitado y comprometido con los valores de nuestra empresa es clave para lograr la satisfacción de nuestros clientes y cumplir con nuestra responsabilidad social y ambiental.</p>
+      <p>Siempre estamos en constante búsqueda de innovaciones y mejoras en nuestros procesos, con el fin de ofrecer un servicio cada vez más eficiente y sostenible. Creemos en la transparencia, la ética y la responsabilidad en nuestra gestión empresarial, y trabajamos día a día para mantener la confianza de nuestros clientes y la sociedad en general.</p>
+    </div>
 
-
-  <h2>Nuestra Misión</h2>
-  <p>
+    <h2>¿Quiénes somos?</h2>
+    <div class="seccion">
+      <ul>
+    Somos una empresa prestadora de servicios públicos, que se encarga de la administración, operación y mantenimiento integral del relleno sanitario Doña Juana, incluida la ejecución del plan de obras e inversiones, en las actividades de disposición final de residuos, tratamiento de lixiviados y tratamiento de residuos provenientes del servicio público de aseo de la ciudad de Bogotá, D.C.</li>
+      
+    <h2>Nuestra Misión</h2>
+    <div class="seccion">
+     </ul> 
     Prestar servicios sostenibles para la gestión integral de residuos sólidos, enfocándonos en el desarrollo de proyectos que contribuyan a la valorización de residuos y que generen un impacto positivo en aspectos ambientales y sociales.
-  </p>
 
-  <h2>Nuestra Visión</h2>
-  <p>
+    <h2>Nuestra Visión</h2>
+    <div class="seccion">
+    </ul> 
     En 2027 seremos una empresa prestadora de los servicios públicos de agua potable y saneamiento básico, implementando las mejores prácticas de mercado, con responsabilidad social y ambiental, en un marco de crecimiento y rentabilidad empresarial.
-  </p>
+    
+    <h2>Nuestros Valores</h2>
+    <div class="seccion">
+    
+        <li><strong>Lealtad:</strong> Valoramos la lealtad hacia nuestros clientes, colaboradores y socios comerciales Fomentamos relaciones duraderas basadas en la confianza mutua y el trabajo en equipo, buscando siempre el beneficio común.</li>
+        <li><strong>Compromiso:</strong> Nos comprometemos a brindar un servicio de calidad y a cumplir con las expectativas de nuestros clientes y partes interesadas. Nos esforzamos por superar los desafíos y cumplir nuestros objetivos con dedicación y profesionalismo.</li>
+        <li><strong>Respeto:</strong> Respetamos la diversidad, los derechos humanos y el medio ambiente en todas nuestras acciones. Tratamos a todos con igualdad y dignidad, promoviendo un entorno inclusivo y libre de discriminación.</li>
+        <li><strong>Integridad:</strong> Actuamos con honestidad, transparencia y ética en todas nuestras operaciones. Nos comprometemos a cumplir con los más altos estándares de integridad y a tomar decisiones basadas en principios sólidos.</li>
+        <li><strong>Resiliencia:</strong> Ante los desafíos y cambios, nos adaptamos y nos fortalecemos.. Somos resilientes, capaces de superar obstáculos y encontrar soluciones creativas. Aprendemos de nuestras experiencias y nos esforzamos por mejorar continuamente.</li>
+      </ol>
+    </div>
 
+    <h2>Contáctenos</h2>
+    <div class="contacto">
+      <p><strong>Dirección:</strong> Avenida Boyacá Kilómetro 5 vía al Llano, Bogotá D.C., Colombia</p>
+      <p><strong>Código Postal:</strong> 111971</p>
+      <p><strong>Teléfono Conmutador:</strong> +57 601 384 88 30</p>
+      <p><strong>Horario de atención:</strong> Lunes a Viernes: 6:00 a.m. a 4:00 p.m. (jornada continua)</p>
+      <p><strong>Notificaciones judiciales:</strong> <a href="mailto:notificaciones@cgr-bogota.com">notificaciones@cgr-bogota.com</a></p>
+    </div>
+  </main>
 </body>
 </html>
 </body>
